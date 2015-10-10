@@ -12,3 +12,4 @@ The following endpoints are implemented in the package right now.
 * [[Project provider|Projects]]
 * [[Supplier provider|Suppliers]]
 * [[Unit provider|Units]]
+* [[Voucher provider|Vouchers]]
