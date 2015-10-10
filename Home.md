@@ -6,3 +6,4 @@ The following endpoints are implemented in the package right now.
 * [[Articles provider|Articles]]
 * [[Company settings|Company Settings]]
 * [[Customers provider|Customers]]
+* [[Invoices provider|Invoices]]
