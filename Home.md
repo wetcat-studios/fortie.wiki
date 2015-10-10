@@ -4,3 +4,4 @@ The following endpoints are implemented in the package right now.
 
 * [[Accounts provider|Accounts]]
 * [[Articles provider|Articles]]
+* [[Company settings|Company Settings]]
