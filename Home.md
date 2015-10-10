@@ -3,3 +3,4 @@ Always consult the main [Fortnox documentation](http://developer.fortnox.se/docu
 The following endpoints are implemented in the package right now.
 
 [[Accounts provider|Accounts]]
+[[Articles provider|Articles]]
