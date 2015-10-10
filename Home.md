@@ -8,3 +8,4 @@ The following endpoints are implemented in the package right now.
 * [[Customers provider|Customers]]
 * [[Invoices provider|Invoices]]
 * [[Price Lists provider|Price Lists]]
+* [[Price provider|Price]]
