@@ -9,3 +9,4 @@ The following endpoints are implemented in the package right now.
 * [[Invoices provider|Invoices]]
 * [[Price Lists provider|Price Lists]]
 * [[Price provider|Price]]
+* [[Project provider|Projects]]
