@@ -10,3 +10,4 @@ The following endpoints are implemented in the package right now.
 * [[Price Lists provider|Price Lists]]
 * [[Price provider|Price]]
 * [[Project provider|Projects]]
+* [[Supplier provider|Suppliers]]
