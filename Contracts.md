@@ -12,97 +12,55 @@ $contract = $fortie->contracts()->find(203);
 
 #### Create a contract
 
-"CustomerNumber": "1",
-    "InvoiceRows": [
-      {
-        "ArticleNumber": "11",
-        "DeliveredQuantity": 1000
-      }
-    ],
-    "PeriodEnd": "2014-05-31",
-    "PeriodStart": "2014-05-01"
 ```php
 $params = [
-  'InvoiceRows' => [
+  'CustomerNumber' => '1',
+  'InvoiceRows'    => [
     [
-      'DeliveredQuantity' => '10.00',
-      'ArticleNumber'     => '66892',
+      'ArticleNumber'     => '11',
+      'DeliveredQuantity' => 1000,
     ]
   ],
-  'CustomerNumber' => '100',
+  'PeriodEnd'      => '2014-05-31',
+  'PeriodStart'    => '2014-05-01',
 ];
-$invoice = $fortie->invoices()->create($params);
+$contract = $fortie->contracts()->create($params);
 ```
 
-#### Update an invoice
+#### Update a contract
 
 ```php
 $params = [
-  'Freight' => '99'
+  'InvoiceRows'    => [
+    [
+      'ArticleNumber'     => '11',
+      'DeliveredQuantity' => 2000,
+    ]
+  ],
 ];
-$invoice = $fortie->invoices()->update('100', $params);
+$contract = $fortie->contracts()->update(2, $params);
 ```
 
-#### Bookkeep an invoice
+#### Finish a contract
 
-Bookkeeps an invoice.
+Set a contract as finished.
 
 ```php
-$fortie->invoices()->bookkeep('100');
+$fortie->contracts()->finish(2);
 ```
 
-#### Cancel an invoice
+#### Create an invoice
 
-Cancels an invoice.
+Create invoice from contract.
 
 ```php
-$fortie->invoices()->cancel('100');
+$fortie->contracts()->createinvoice(2);
 ```
 
-#### Credit an invoice
+#### Increate invoice count
 
-Creates a credit invoice from the provided invoice. The created credit invoice will be referenced in the property CreditInvoiceReference.
-
-```php
-$fortie->invoices()->credit('100');
-```
-
-#### Email an invoice
-
-Sends an e-mail to the customer with an attached PDF document of the invoice. You can use the properties in the EmailInformation to customize the e-mail message on each invoice.
+Increases the invoice count without creating an invoice.
 
 ```php
-$fortie->invoices()->email('100');
-```
-
-#### Print an invoice
-
-This action returns a PDF document with the current template that is used by the specific document. Note that this action also sets the property Sent as true.
-
-```php
-$fortie->invoices()->write('100');
-```
-
-#### Print a reminder invoice
-
-This action returns a PDF document with the current reminder template that is used by the specific document. Note that this action also sets the property Sent as true.
-
-```php
-$fortie->invoices()->reminder('100');
-```
-
-#### External print the invoice
-
-This action is used to set the field Sent as true from an external system without generating a PDF.
-
-```php
-$fortie->invoices()->external('100');
-```
-
-#### Preview an invoice
-
-This action returns a PDF document with the current template that is used by the specific document. Apart from the action print, this action doesn’t set the property Sent as true.
-
-```php
-$fortie->invoices()->preview('100');
+$fortie->contracts()->increaseinvoicecount('100');
 ```
