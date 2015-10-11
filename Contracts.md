@@ -1,4 +1,4 @@
-* #### List all contracts
+#### List all contracts
 
 ```php
 $contracts = $fortie->contracts()->all();
