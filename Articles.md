@@ -24,6 +24,7 @@ $article = $fortie->articles()->create($params);
 
 ```php
 $params = [
+  'ArticleNumber' => 'FRPPLUS',
   'Description'   => 'Extra förpackning, uppdaterad',
 ];
 $article = $fortie->articles()->update('FRPPLUS', $params);
