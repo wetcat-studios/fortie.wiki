@@ -28,5 +28,5 @@ $price = $fortie->prices()->create($params);
 $params = [
   'Price' => 129,
 ];
-$price = $fortie->accounts()->update($priceList, $articleNumber, $fromQuantity, $params);
+$price = $fortie->prices()->update($priceList, $articleNumber, $fromQuantity, $params);
 ```
