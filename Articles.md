@@ -4,10 +4,10 @@
 $articles = $fortie->articles()->all();
 ```
 
-#### Retrieve an article
+#### Retrieve an article with an ID of 1
 
 ```php
-$articles = $fortie->articles()->all();
+$articles = $fortie->articles()->find(1);
 ```
 
 #### Create an article
